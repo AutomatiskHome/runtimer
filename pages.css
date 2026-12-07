@@ -1,0 +1,35 @@
+/* Inhaltsseiten: gemeinsame Gestaltung aus home.css, ohne externe Ressourcen. */
+.document-page .header{border-bottom:1px solid var(--line)}
+.document-page .header nav a[aria-current="page"]{color:var(--green);text-decoration:underline;text-decoration-thickness:2px}
+.page-heading{padding-block:4.5rem 3.5rem}
+.page-heading h1{max-width:1000px;font-size:clamp(2.6rem,5.5vw,4.8rem);overflow-wrap:anywhere;hyphens:auto}
+.page-heading .lead{max-width:740px;font-size:clamp(1.2rem,2vw,1.55rem);color:var(--muted);margin-top:1.6rem}
+.page-heading .meta{margin-top:1.5rem;color:var(--muted);font-size:.94rem}
+.document-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:4rem;align-items:start;padding-bottom:5rem}
+.contents{position:sticky;top:2rem;background:var(--mint);border-radius:20px;padding:1.4rem}
+.contents-title{font-size:.875rem;font-weight:750;color:var(--green);margin-bottom:.8rem}
+.contents ul{list-style:none;padding:0;margin:0}
+.contents li+li{margin-top:.7rem}
+.contents a{display:block;font-size:.94rem;line-height:1.45;text-decoration:none;overflow-wrap:anywhere}
+.contents a:hover{color:var(--green);text-decoration:underline}
+.document-content{min-width:0;max-width:800px}
+.document-section{padding:2rem 0;border-top:1px solid var(--line)}
+.document-section:first-child{padding:2rem;border:0;border-radius:24px;background:var(--surface);margin-bottom:1rem}
+.document-section h2{font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.2;margin-bottom:1.4rem;hyphens:auto;overflow-wrap:anywhere}
+.document-section h3{margin-top:2rem;margin-bottom:.8rem;line-height:1.3;font-size:1.3rem;letter-spacing:-.02em}
+.document-section p+p{margin-top:1rem}
+.document-section ul,.document-section ol{padding-left:1.35rem;margin:1rem 0 1.5rem}
+.document-section li+li{margin-top:.65rem}
+.document-section li::marker{color:var(--green)}
+.document-section a{color:var(--green);overflow-wrap:anywhere}
+.document-section details{border:1px solid var(--line);border-radius:16px;margin:.8rem 0;background:#fff}
+.document-section summary{padding:1.1rem 1.25rem;font-weight:650;cursor:pointer;line-height:1.45;border-radius:16px}
+.document-section summary::marker{color:var(--green)}
+.document-section summary:hover{background:var(--mint)}
+.document-section summary:focus-visible{outline:3px solid #247aeb;outline-offset:3px}
+.document-section details[open]{background:var(--mint);border-color:#bdd4c4}
+.document-section details p{padding:0 1.25rem 1.25rem}
+@media(max-width:1000px){.document-layout{grid-template-columns:210px minmax(0,1fr);gap:2rem}.contents{padding:1.2rem}}
+@media(max-width:760px){.page-heading{padding-block:2.5rem 2rem}.document-layout{grid-template-columns:1fr;gap:2rem;padding-bottom:3rem}.contents{position:static}.contents ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.2rem}.contents li+li{margin-top:0}.document-section:first-child{padding:1.5rem}.document-section{padding-block:1.75rem}}
+@media(max-width:420px){.contents ul{grid-template-columns:1fr}.page-heading h1{font-size:2.5rem}}
+@media print{.header,.footer,.skip-link,.contents{display:none}.document-layout{display:block}.wrap{width:100%}.page-heading{padding-block:1rem}.document-section:first-child{padding:0;background:none}.document-section details{break-inside:avoid}}
